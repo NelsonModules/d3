@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xmldoc>
+  <copyright>SPDX-License-Identifier: LGPL-3.0-or-later</copyright>
+  <language>en_US</language>
+  <keyword>d3.bubblemap</keyword>
+  <short_description>bubble map over the world.</short_description>
+  <syntax>
+    <syntax_item>c = d3.bubblemap(lon, lat, values)</syntax_item>
+  </syntax>
+  <param_input>
+    <param_input_item>
+      <param_name>lon</param_name>
+      <param_description>longitudes.</param_description>
+    </param_input_item>
+    <param_input_item>
+      <param_name>lat</param_name>
+      <param_description>latitudes.</param_description>
+    </param_input_item>
+    <param_input_item>
+      <param_name>values</param_name>
+      <param_description>the value at each point.</param_description>
+    </param_input_item>
+  </param_input>
+  <param_output>
+    <param_output_item>
+      <param_name>c</param_name>
+      <param_description>a d3.chart object.</param_description>
+    </param_output_item>
+  </param_output>
+  <description>
+    <p>Circles sized by value at geographic points, over the bundled world map.</p>
+  </description>
+  <used_function />
+  <bibliography>https://d3js.org</bibliography>
+  <examples>
+    <example_item>
+      <example_item_type>nelson</example_item_type>
+      <example_item_description />
+      <example_item_data><![CDATA[d3.bubblemap([2.35 -74 139.7], [48.86 40.7 35.7], [20 40 35]).show();]]></example_item_data>
+      <example_item_img src="../../images/d3_bubblemap.png" align="middle" />
+    </example_item>
+  </examples>
+  <see_also>
+      <see_also_item>
+        <link linkend="${d3}d3.spikemap">d3.spikemap</link>
+      </see_also_item>
+      <see_also_item>
+        <link linkend="${d3}d3.choropleth">d3.choropleth</link>
+      </see_also_item>
+  </see_also>
+  <history>
+    <history_item>
+      <history_version>1.0.0</history_version>
+      <history_description>initial version</history_description>
+    </history_item>
+  </history>
+  <authors>
+    <author_item>Allan CORNET</author_item>
+  </authors>
+</xmldoc>

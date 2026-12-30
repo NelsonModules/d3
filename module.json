@@ -1,0 +1,32 @@
+{
+  "module": "d3",
+  "title": "d3",
+  "version": "1.0.0",
+  "author": "Allan CORNET",
+  "summary": "Data-driven D3.js visualizations for Nelson: bar, line, area, scatter, pie, donut, histogram, heatmap, force graph, tree, treemap, chord, sankey, world choropleth and contour, built in pure Nelson with offline rendering and HTML/PNG/SVG export.",
+  "description": "A D3.js binding for Nelson in the spirit of D3: factories generate idiomatic D3 render functions (scales, axes, shapes, layouts, the data join) under the hood, while the user writes only Nelson and manipulates Nelson objects. Charts render live in the WebView/WebAssembly desktop and export self-contained HTML everywhere else. A render-function escape hatch reaches the full power of D3 for advanced use.",
+  "license": "LGPL-3.0-or-later",
+  "copyright": "Copyright (c) 2016-present Allan CORNET",
+  "builtin": false,
+  "platforms": "all",
+  "nelson": ">=2.0.0",
+  "dependencies": {},
+  "keywords": [
+    "nelson",
+    "nelson-lang",
+    "d3",
+    "d3js",
+    "charts",
+    "visualization",
+    "svg",
+    "plot"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nelson-numerical-software/d3.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nelson-numerical-software/d3/issues"
+  },
+  "homepage": "https://github.com/Nelson-numerical-software/d3"
+}

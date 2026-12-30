@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xmldoc>
+  <copyright>SPDX-License-Identifier: LGPL-3.0-or-later</copyright>
+  <language>fr_FR</language>
+  <keyword>d3.marimekko</keyword>
+  <short_description>graphe mosaique (Marimekko).</short_description>
+  <syntax>
+    <syntax_item>c = d3.marimekko(M, rows, cols)</syntax_item>
+  </syntax>
+  <param_input>
+    <param_input_item>
+      <param_name>M</param_name>
+      <param_description>une matrice (les lignes sont des segments, les colonnes des categories).</param_description>
+    </param_input_item>
+    <param_input_item>
+      <param_name>rows</param_name>
+      <param_description>libelles de segments.</param_description>
+    </param_input_item>
+    <param_input_item>
+      <param_name>cols</param_name>
+      <param_description>libelles de categories.</param_description>
+    </param_input_item>
+  </param_input>
+  <param_output>
+    <param_output_item>
+      <param_name>c</param_name>
+      <param_description>un objet d3.chart.</param_description>
+    </param_output_item>
+  </param_output>
+  <description>
+    <p>Un graphe mosaique a largeurs de colonnes variables.</p>
+  </description>
+  <used_function />
+  <bibliography>https://d3js.org</bibliography>
+  <examples>
+    <example_item>
+      <example_item_type>nelson</example_item_type>
+      <example_item_description />
+      <example_item_data><![CDATA[M = [20 14 8; 10 18 6; 6 9 20];
+d3.marimekko(M, {'A','B','C'}, {'X','Y','Z'}).show();]]></example_item_data>
+      <example_item_img src="../../images/d3_marimekko.svg" align="middle" />
+    </example_item>
+  </examples>
+  <see_also>
+      <see_also_item>
+        <link linkend="${d3}d3.bar">d3.bar</link>
+      </see_also_item>
+      <see_also_item>
+        <link linkend="${d3}d3.heatmap">d3.heatmap</link>
+      </see_also_item>
+  </see_also>
+  <history>
+    <history_item>
+      <history_version>1.0.0</history_version>
+      <history_description>version initiale</history_description>
+    </history_item>
+  </history>
+  <authors>
+    <author_item>Allan CORNET</author_item>
+  </authors>
+</xmldoc>

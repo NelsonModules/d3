@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xmldoc>
+  <copyright>SPDX-License-Identifier: LGPL-3.0-or-later</copyright>
+  <language>fr_FR</language>
+  <keyword>d3.chart</keyword>
+  <short_description>l'objet graphe D3.</short_description>
+  <syntax>
+    <syntax_item>c = d3.chart(type)</syntax_item>
+  </syntax>
+  <param_input>
+    <param_input_item>
+      <param_name>type</param_name>
+      <param_description>le nom de la famille (informatif).</param_description>
+    </param_input_item>
+  </param_input>
+  <param_output>
+    <param_output_item>
+      <param_name>c</param_name>
+      <param_description>un objet d3.chart.</param_description>
+    </param_output_item>
+  </param_output>
+  <description>
+    <p>L'objet graphe: des donnees, une structure de configuration et une fonction de rendu D3. On en construit un avec une factory et on l'affine avec les methodes chainees (title, size, margin, scaleX, color, show, save). Les factories ecrivent la fonction de rendu pour vous, le cas courant ne demande pas de JavaScript.</p>
+    <p>Dans le bureau WebView / WebAssembly live, un graphe peut etre embarque dans une figure a vous, a cote de widgets uicontrol, pour un tableau de bord interactif : l'afficher avec 'Parent', fig et une 'Position', [x y w h] (ou 'Layout', [ligne colonne] dans un uigridlayout ; il remplit le parent si la position est omise). Les methodes component() et figure() renvoient le composant uihtml live et son conteneur, donc le graphe s'integre a n'importe quel conteneur ou layout Nelson ; un callback de widget le pilote avec data / config / update, et il remonte les clics via onClick. L'embarquement demande l'affichage live ; ailleurs, save() exporte une page HTML autonome.</p>
+  </description>
+  <used_function />
+  <bibliography>https://d3js.org</bibliography>
+  <examples>
+    <example_item>
+      <example_item_type>nelson</example_item_type>
+      <example_item_description />
+      <example_item_data><![CDATA[c = d3.bar({'a','b'}, [1 2]).title('T').color('tableau');
+c.show();]]></example_item_data>
+      <example_item_img src="../../images/d3_chart.svg" align="middle" />
+    </example_item>
+    <example_item>
+      <example_item_type>nelson</example_item_type>
+      <example_item_description>embarque dans une uifigure a cote d'un widget (WebView live)</example_item_description>
+      <example_item_data><![CDATA[fig = uifigure('Position', [100 100 700 500]);
+c = d3.scatter(1:20, (1:20) + 3*sin(1:20));
+c.show('Parent', fig, 'Position', [20 20 660 460]);
+uicontrol(fig, 'Style', 'pushbutton', 'String', 'dark', ...
+  'Position', [20 466 80 24], 'Callback', @(s, e) c.theme('dark').update());]]></example_item_data>
+    </example_item>
+  </examples>
+  <see_also>
+      <see_also_item>
+        <link linkend="${d3}d3.bar">d3.bar</link>
+      </see_also_item>
+      <see_also_item>
+        <link linkend="${d3}d3.render">d3.render</link>
+      </see_also_item>
+      <see_also_item>
+        <link linkend="${d3}d3.fn">d3.fn</link>
+      </see_also_item>
+  </see_also>
+  <history>
+    <history_item>
+      <history_version>1.0.0</history_version>
+      <history_description>version initiale</history_description>
+    </history_item>
+  </history>
+  <authors>
+    <author_item>Allan CORNET</author_item>
+  </authors>
+</xmldoc>

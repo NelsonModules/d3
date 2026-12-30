@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xmldoc>
+  <copyright>SPDX-License-Identifier: LGPL-3.0-or-later</copyright>
+  <language>fr_FR</language>
+  <module_name>d3</module_name>
+  <chapter>d3</chapter>
+  <chapter_description>
+    <p>Visualisations D3.js pilotees par les donnees pour Nelson.</p>
+  </chapter_description>
+</xmldoc>

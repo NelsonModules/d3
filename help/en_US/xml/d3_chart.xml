@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xmldoc>
+  <copyright>SPDX-License-Identifier: LGPL-3.0-or-later</copyright>
+  <language>en_US</language>
+  <keyword>d3.chart</keyword>
+  <short_description>the D3 chart object.</short_description>
+  <syntax>
+    <syntax_item>c = d3.chart(type)</syntax_item>
+  </syntax>
+  <param_input>
+    <param_input_item>
+      <param_name>type</param_name>
+      <param_description>the family name (informational).</param_description>
+    </param_input_item>
+  </param_input>
+  <param_output>
+    <param_output_item>
+      <param_name>c</param_name>
+      <param_description>a d3.chart object.</param_description>
+    </param_output_item>
+  </param_output>
+  <description>
+    <p>The chart object: data, a configuration struct and a D3 render function. Build one with a factory and refine it with the fluent methods (title, size, margin, scaleX, color, show, save). The factories write the render function for you, so the common case needs no JavaScript.</p>
+    <p>In the live WebView / WebAssembly desktop a chart can be embedded in a UI figure of your own, next to uicontrol widgets, for an interactive dashboard: show it with 'Parent', fig and a 'Position', [x y w h] (or 'Layout', [row col] in a uigridlayout; it fills the parent when the position is omitted). The methods component() and figure() return the live uihtml component and its container, so the chart integrates with any Nelson container or layout; a widget callback drives it with data / config / update, and it reports clicks back through onClick. Embedding needs the live display; elsewhere save() exports a self-contained HTML page.</p>
+  </description>
+  <used_function />
+  <bibliography>https://d3js.org</bibliography>
+  <examples>
+    <example_item>
+      <example_item_type>nelson</example_item_type>
+      <example_item_description />
+      <example_item_data><![CDATA[c = d3.bar({'a','b'}, [1 2]).title('T').color('tableau');
+c.show();]]></example_item_data>
+      <example_item_img src="../../images/d3_chart.svg" align="middle" />
+    </example_item>
+    <example_item>
+      <example_item_type>nelson</example_item_type>
+      <example_item_description>embed in a uifigure next to a widget (live WebView)</example_item_description>
+      <example_item_data><![CDATA[fig = uifigure('Position', [100 100 700 500]);
+c = d3.scatter(1:20, (1:20) + 3*sin(1:20));
+c.show('Parent', fig, 'Position', [20 20 660 460]);
+uicontrol(fig, 'Style', 'pushbutton', 'String', 'dark', ...
+  'Position', [20 466 80 24], 'Callback', @(s, e) c.theme('dark').update());]]></example_item_data>
+    </example_item>
+  </examples>
+  <see_also>
+      <see_also_item>
+        <link linkend="${d3}d3.bar">d3.bar</link>
+      </see_also_item>
+      <see_also_item>
+        <link linkend="${d3}d3.render">d3.render</link>
+      </see_also_item>
+      <see_also_item>
+        <link linkend="${d3}d3.fn">d3.fn</link>
+      </see_also_item>
+  </see_also>
+  <history>
+    <history_item>
+      <history_version>1.0.0</history_version>
+      <history_description>initial version</history_description>
+    </history_item>
+  </history>
+  <authors>
+    <author_item>Allan CORNET</author_item>
+  </authors>
+</xmldoc>

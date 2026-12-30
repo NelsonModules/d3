@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xmldoc>
+  <copyright>SPDX-License-Identifier: LGPL-3.0-or-later</copyright>
+  <language>en_US</language>
+  <keyword>d3 overview</keyword>
+  <short_description>getting started with the d3 toolbox.</short_description>
+  <syntax>
+    <syntax_item>c = d3.&lt;family&gt;(data, ...)</syntax_item>
+  </syntax>
+  <description>
+    <p>The d3 toolbox draws charts with D3.js from Nelson. You call a factory to make a chart, set a few options, then show it or save it. For common charts you write only Nelson code, with no JavaScript. The D3 library is included in the module, so charts work offline.</p>
+    <p>Make a chart. There is one factory per chart type, for example d3.bar, d3.line, d3.scatter, d3.pie, d3.heatmap, d3.boxplot, d3.choropleth and d3.force. Each one takes Nelson data (a numeric array, a cell of labels, a struct array or a table) and returns a chart object.</p>
+    <p>Set options. Each method returns the chart, so you can chain the calls: title, xlabel, ylabel, size, margin, scaleX, scaleY, color, grid, legend and theme. The x, y and series options pick columns of a struct or a table by name. If the x values are a datetime, the chart uses a time axis.</p>
+    <p>Show and save. show displays the chart (live on the desktop, or in the Qt viewer or a web browser). update refreshes a live chart. html and save write one HTML file. saveImage and saveSVG write a PNG or an SVG file. json returns the data and the options.</p>
+    <p>Interaction. onClick and onHover send events back to Nelson when the chart is live. zoom turns on zoom and pan. onBrush sends the selected x range back to Nelson. legendToggle lets you click the legend to hide or show a series. You can also place a chart inside your own uifigure, next to uicontrol widgets, with show('Parent', fig, 'Position', [x y w h]), to build a small dashboard.</p>
+    <p>Custom charts. If no factory fits, d3.render(data, fn) lets you draw with your own D3 function, and d3.fn marks a JavaScript accessor. You do not need these for common charts.</p>
+  </description>
+  <used_function />
+  <bibliography>https://d3js.org</bibliography>
+  <examples>
+    <example_item>
+      <example_item_type>nelson</example_item_type>
+      <example_item_description>a chart in one line</example_item_description>
+      <example_item_data><![CDATA[d3.bar({'Q1','Q2','Q3','Q4'}, [12 19 7 15]).title('Revenue').show();]]></example_item_data>
+    </example_item>
+    <example_item>
+      <example_item_type>nelson</example_item_type>
+      <example_item_description>set options and save a file</example_item_description>
+      <example_item_data><![CDATA[x = 0:0.2:2*pi;
+c = d3.line(x, [sin(x).', cos(x).'], 'Names', {'sin', 'cos'});
+c.title('Trigonometry').xlabel('x').zoom();
+c.save('trig.html');]]></example_item_data>
+    </example_item>
+  </examples>
+  <see_also>
+      <see_also_item>
+        <link linkend="${d3}d3.chart">d3.chart</link>
+      </see_also_item>
+      <see_also_item>
+        <link linkend="${d3}d3.bar">d3.bar</link>
+      </see_also_item>
+      <see_also_item>
+        <link linkend="${d3}d3.render">d3.render</link>
+      </see_also_item>
+  </see_also>
+  <history>
+    <history_item>
+      <history_version>1.0.0</history_version>
+      <history_description>initial version</history_description>
+    </history_item>
+  </history>
+  <authors>
+    <author_item>Allan CORNET</author_item>
+  </authors>
+</xmldoc>

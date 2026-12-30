@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xmldoc>
+  <copyright>SPDX-License-Identifier: LGPL-3.0-or-later</copyright>
+  <language>en_US</language>
+  <keyword>d3.icicle</keyword>
+  <short_description>icicle of a hierarchy.</short_description>
+  <syntax>
+    <syntax_item>c = d3.icicle(root)</syntax_item>
+  </syntax>
+  <param_input>
+    <param_input_item>
+      <param_name>root</param_name>
+      <param_description>a hierarchy struct.</param_description>
+    </param_input_item>
+  </param_input>
+  <param_output>
+    <param_output_item>
+      <param_name>c</param_name>
+      <param_description>a d3.chart object.</param_description>
+    </param_output_item>
+  </param_output>
+  <description>
+    <p>A rectangular partition of a hierarchy.</p>
+  </description>
+  <used_function />
+  <bibliography>https://d3js.org</bibliography>
+  <examples>
+    <example_item>
+      <example_item_type>nelson</example_item_type>
+      <example_item_description />
+      <example_item_data><![CDATA[root = struct('name','r','children',{{struct('name','a','value',3)}});
+d3.icicle(root).show();]]></example_item_data>
+      <example_item_img src="../../images/d3_icicle.svg" align="middle" />
+    </example_item>
+  </examples>
+  <see_also>
+      <see_also_item>
+        <link linkend="${d3}d3.sunburst">d3.sunburst</link>
+      </see_also_item>
+      <see_also_item>
+        <link linkend="${d3}d3.treemap">d3.treemap</link>
+      </see_also_item>
+  </see_also>
+  <history>
+    <history_item>
+      <history_version>1.0.0</history_version>
+      <history_description>initial version</history_description>
+    </history_item>
+  </history>
+  <authors>
+    <author_item>Allan CORNET</author_item>
+  </authors>
+</xmldoc>
