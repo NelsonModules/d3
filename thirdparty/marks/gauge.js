@@ -2,8 +2,10 @@
 (svg, data, config, d3, nelson) => {
   const W = +config.width || 420, H = +config.height || 300;
   if (config.title) { svg.append("text").attr("x", W/2).attr("y", 20).attr("text-anchor","middle").attr("font-size",16).attr("font-weight",600).attr("fill","currentColor").text(config.title); }
-  const R = Math.min(W, H * 1.4) / 2 - 20;
-  const g = svg.append("g").attr("transform", "translate(" + (W/2) + "," + (H*0.72) + ")");
+  // The arc spans +/-135 degrees: it is R high above its center and 0.71 R below.
+  const top = config.title ? 32 : 8;
+  const R = Math.min(W / 2 - 10, (H - top - 8) / 1.71);
+  const g = svg.append("g").attr("transform", "translate(" + (W/2) + "," + (top + R) + ")");
   const a0 = -Math.PI*0.75, a1 = Math.PI*0.75;
   const vmin = data.min, vmax = data.max, val = data.value;
   const scale = d3.scaleLinear().domain([vmin, vmax]).range([a0, a1]).clamp(true);

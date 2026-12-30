@@ -23,10 +23,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Nelson-numerical-software/d3.git"
+    "url": "git+https://github.com/NelsonModules/d3.git"
   },
   "bugs": {
-    "url": "https://github.com/Nelson-numerical-software/d3/issues"
+    "url": "https://github.com/NelsonModules/d3/issues"
   },
-  "homepage": "https://github.com/Nelson-numerical-software/d3"
+  "homepage": "https://github.com/NelsonModules/d3"
 }
